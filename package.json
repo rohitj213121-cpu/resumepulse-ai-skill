@@ -1,0 +1,22 @@
+{
+  "name": "resumepulse-ai-skill",
+  "version": "1.0.0",
+  "description": "ATS Resume Checker and 6-Second Recruiter Auditor Skill for AI Agents",
+  "main": "index.js",
+  "bin": {
+    "resumepulse": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "ats",
+    "resume",
+    "cv",
+    "career",
+    "recruiter",
+    "agent-skill"
+  ],
+  "author": "Rohit Jha",
+  "license": "MIT"
+}
